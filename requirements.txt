@@ -1,0 +1,11 @@
+anthropic>=0.40.0
+langgraph>=0.2.50
+langchain-core>=0.3.0
+streamlit>=1.40.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+pm4py>=2.7.0
+plotly>=5.20.0
+fpdf2>=2.8.0
+langfuse>=2.0.0
